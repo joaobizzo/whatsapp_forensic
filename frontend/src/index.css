@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wa-bg: var(--wa-bg);
+  --color-wa-panel: var(--wa-panel);
+  --color-wa-header: var(--wa-header);
+  --color-wa-border: var(--wa-border);
+  --color-wa-text-primary: var(--wa-text-primary);
+  --color-wa-text-secondary: var(--wa-text-secondary);
+  --color-wa-chat-bg: var(--wa-chat-bg);
+  --color-wa-bubble-sent: var(--wa-bubble-sent);
+  --color-wa-bubble-recv: var(--wa-bubble-recv);
+  --color-wa-bubble-sent-text: var(--wa-bubble-sent-text);
+  --color-wa-bubble-recv-text: var(--wa-bubble-recv-text);
+  --color-wa-bubble-sent-laudo: var(--wa-bubble-sent-laudo);
+  --color-wa-bubble-recv-laudo: var(--wa-bubble-recv-laudo);
+  --color-wa-active-tile: var(--wa-active-tile);
+  --color-wa-hover-tile: var(--wa-hover-tile);
+  --color-wa-input-bg: var(--wa-input-bg);
+  --color-wa-card-bg: var(--wa-card-bg);
+  --color-wa-card-border: var(--wa-card-border);
+  --color-wa-forensic-bg: var(--wa-forensic-bg);
+  --color-wa-badge-bg: var(--wa-badge-bg);
+  --color-wa-system-bg: var(--wa-system-bg);
+  --color-wa-system-text: var(--wa-system-text);
+  --color-wa-json-bg: var(--wa-json-bg);
+  --color-wa-json-text: var(--wa-json-text);
+  --color-wa-error-bg: var(--wa-error-bg);
+  --color-wa-error-border: var(--wa-error-border);
+  --color-wa-error-text: var(--wa-error-text);
+  --color-wa-warn-bg: var(--wa-warn-bg);
+  --color-wa-warn-border: var(--wa-warn-border);
+  --color-wa-warn-text: var(--wa-warn-text);
+}
+
+:root {
+  /* Default: WhatsApp Web Dark Mode */
+  --wa-bg: #0b141a;
+  --wa-panel: #111b21;
+  --wa-header: #202c33;
+  --wa-border: #222e35;
+  --wa-text-primary: #e9edef;
+  --wa-text-secondary: #8696a0;
+  --wa-chat-bg: #0b141a;
+  --wa-bubble-sent: #005c4b;
+  --wa-bubble-recv: #202c33;
+  --wa-bubble-sent-text: #e9edef;
+  --wa-bubble-recv-text: #e9edef;
+  --wa-bubble-sent-laudo: #004d3e;
+  --wa-bubble-recv-laudo: #28343e;
+  --wa-active-tile: #2a3942;
+  --wa-hover-tile: #202c33;
+  --wa-input-bg: #2a3942;
+  --wa-card-bg: #1e293b;
+  --wa-card-border: #334155;
+  --wa-forensic-bg: #0f172a;
+  --wa-badge-bg: #00a884;
+  --wa-system-bg: #182229;
+  --wa-system-text: #8696a0;
+  --wa-json-bg: #090d16;
+  --wa-json-text: #38bdf8;
+  --wa-error-bg: #1a1515;
+  --wa-error-border: #7f1d1d;
+  --wa-error-text: #fca5a5;
+  --wa-warn-bg: #1c1917;
+  --wa-warn-border: #78350f;
+  --wa-warn-text: #fde047;
+  --scrollbar-thumb: rgba(255, 255, 255, 0.12);
+  --scrollbar-thumb-hover: rgba(255, 255, 255, 0.25);
+}
+
+:root.light {
+  /* WhatsApp Web Light Mode */
+  --wa-bg: #f0f2f5;
+  --wa-panel: #ffffff;
+  --wa-header: #f0f2f5;
+  --wa-border: #e9edef;
+  --wa-text-primary: #111b21;
+  --wa-text-secondary: #667781;
+  --wa-chat-bg: #efeae2;
+  --wa-bubble-sent: #d9fdd3;
+  --wa-bubble-recv: #ffffff;
+  --wa-bubble-sent-text: #111b21;
+  --wa-bubble-recv-text: #111b21;
+  --wa-bubble-sent-laudo: #c0f7b5;
+  --wa-bubble-recv-laudo: #f4f4f4;
+  --wa-active-tile: #ebebeb;
+  --wa-hover-tile: #f5f6f6;
+  --wa-input-bg: #f0f2f5;
+  --wa-card-bg: #ffffff;
+  --wa-card-border: #cbd5e1;
+  --wa-forensic-bg: #f8fafc;
+  --wa-badge-bg: #25d366;
+  --wa-system-bg: #e1f3ff;
+  --wa-system-text: #54656f;
+  --wa-json-bg: #f1f5f9;
+  --wa-json-text: #0369a1;
+  --wa-error-bg: #fef2f2;
+  --wa-error-border: #fecaca;
+  --wa-error-text: #dc2626;
+  --wa-warn-bg: #fffbeb;
+  --wa-warn-border: #fef3c7;
+  --wa-warn-text: #d97706;
+  --scrollbar-thumb: rgba(0, 0, 0, 0.15);
+  --scrollbar-thumb-hover: rgba(0, 0, 0, 0.3);
+}
+
+body {
+  margin: 0;
+  background-color: var(--wa-bg);
+  color: var(--wa-text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Scrollbar styles matching the active theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
